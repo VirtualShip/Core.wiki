@@ -80,7 +80,14 @@ The Garage folder is where VirtualShip will store the actual package you want to
 ```
 sudo mkdir Garage
 ```
-And all the folders should be created now.
+### Permissions
+And all the folders should be created now. The next step is to modify the permissions of these three folders using the ```chmod``` command. Run the following commands below (it may ask for your password):
+```
+sudo chmod -R 777 Shipper
+sudo chmod -R 777 Warehouse
+sudo chmod -R 777 Garage
+```
+Note: The above commands assume you are in the directory ```/usr/local```
 
 ## Edit PATH
 After you create all of these folders, you must update the PATH variable to match. The PATH is what the system looks for when you run a command. If these folders are not in the PATH variable, the shell will return a ```command not found``` error, which no one wants. We will need to add:
