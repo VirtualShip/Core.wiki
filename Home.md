@@ -11,6 +11,6 @@ VirtualShip is currently being actively developed. New downloads will be added t
 For newcomers, below is a list of pages they should read first.
 
 ## Start Here
-* Terminology Guide
-* Installation Guide
+* [Terminology Guide](https://github.com/VirtualShip/Core/wiki/Terminology-Guide)
+* [Installation Guide](https://github.com/VirtualShip/Core/wiki/Installation-Guide)
 * Commands Guide
