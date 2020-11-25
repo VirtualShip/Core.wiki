@@ -8,4 +8,9 @@ VirtualShip creates a small folder, referred to as 'The Warehouse' (or simply Wa
 
 VirtualShip is currently being actively developed. New downloads will be added to the Products repository, and the stocks to the Stocks repository. All released code will be labeled (in a commit) as either 'alpha', 'beta', or 'stable'."
 
-For newcomers, below is a list of pages they should read first:
+For newcomers, below is a list of pages they should read first.
+
+## Start Here
+* Terminology Guide
+* Installation Guide
+* Commands Guide
