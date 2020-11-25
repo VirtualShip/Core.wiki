@@ -1,4 +1,5 @@
 # For Mac OS
+The preferred method to install VirtualShip on Mac OS is to use the provided installation package (at https://github.com/VirtualShip/Core/releases/tag/v0.1.0-alpha). After, you can install the dependencies listed below. However, if that doesn't work, you can follow the installation guide here.
 ## Install Dependencies
 First things first, we must install dependencies. Since VirtualShip is still in its pre-production stages, many of the following stocks have not been created. Below is a list of all the dependencies that must be created, and then we will go into much more detail:
 * Python 3
