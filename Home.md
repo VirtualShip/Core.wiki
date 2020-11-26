@@ -13,4 +13,4 @@ For newcomers, below is a list of pages they should read first.
 ## Start Here
 * [Terminology Guide](https://github.com/VirtualShip/Core/wiki/Terminology-Guide)
 * [Installation Guide](https://github.com/VirtualShip/Core/wiki/Installation-Guide)
-* Commands Guide
+* [Commands Guide](https://github.com/VirtualShip/Core/wiki/Commands-Guide)
