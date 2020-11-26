@@ -1,5 +1,17 @@
 # For Mac OS
 The preferred method to install VirtualShip on Mac OS is to use the provided installation package (at https://github.com/VirtualShip/Core/releases/tag/v0.1.0-alpha). After, you can install the dependencies listed below. However, if that doesn't work, you can follow the installation guide here.
+
+However, when you first click on it, a window will pop up saying that that "VirtualShip.pkg" is from an unidentified developer, and that there might be malware. We promise you that there aren't any malware, and if you still don't believe us, go ahead and inspect the code yourself and manually compile it. This "unidentified developer" window only means that we didn't pay $99 to Apple, a trillion dollar company, this year.
+
+You can work around it and force Apple to open it. Go to the System Preferences application (Settings), and click 'Security & Privacy'. After trying to open the package file, you will notice the following statement in System Preferences:
+```
+"VirtualShip.pkg" was blocked from use because it is not from an identified developer.
+```
+Next to it, you will find an ```Open Anyway``` button. Click on it, and a window with the following will open:
+```
+macOS cannot verify the developer of "VirtualShip.pkg". Are you sure you want to open it?
+```
+Click the ```Open``` button, and after you follow all the directions, VirtualShip will be installed.
 ## Install Dependencies
 First things first, we must install dependencies. Since VirtualShip is still in its pre-production stages, many of the following stocks have not been created. Below is a list of all the dependencies that must be created, and then we will go into much more detail:
 * Python 3
