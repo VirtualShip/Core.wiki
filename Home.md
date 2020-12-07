@@ -4,7 +4,7 @@ Welcome to the VirtualShip wiki! This wiki is intended as a place to document ev
 
 This fills the gap as a hassle-free and fast alternative to Homebrew, and as the package manager that Apple (and Microsoft) happen to not install on their operating systems.
 
-VirtualShip will create two folders, inside which it will operate in. The first folder is the Warehouse folder, where the code in this repository is stored. The final folder is the Garage folder, where the packages will be installed in. Note: VirtualShip will operate only within the Warehouse, the Garage, and the Shipper environments.
+VirtualShip will create two folders, inside which it will operate in. The first folder is the Warehouse folder, where the code in this repository is stored. The final folder is the Garage folder, where the packages will be installed in. Note: VirtualShip will operate only within the Warehouse and the Garage environments.
 
 VirtualShip is currently being actively developed. New downloads will be added to the Products repository, and the stocks to the Stocks repository. All released code will be labeled (in a commit) as either 'alpha', 'beta', or 'stable'."
 
