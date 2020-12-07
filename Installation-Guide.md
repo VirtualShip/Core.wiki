@@ -1,17 +1,5 @@
 # For Mac OS
-The preferred method to install VirtualShip on Mac OS is to use the provided installation package (at https://github.com/VirtualShip/Core/releases/tag/v0.1.0-alpha). After, you can install the dependencies listed below. However, if that doesn't work, you can follow the installation guide here.
-
-However, when you first click on it, a window will pop up saying that that "VirtualShip.pkg" is from an unidentified developer, and that there might be malware. We promise you that there aren't any malware, and if you still don't believe us, go ahead and inspect the code yourself and manually compile it. This "unidentified developer" window only means that we didn't pay $99 to Apple, a trillion dollar company, this year.
-
-You can work around it and force Apple to open it. Go to the System Preferences application (Settings), and click 'Security & Privacy'. After trying to open the package file, you will notice the following statement in System Preferences:
-```
-"VirtualShip.pkg" was blocked from use because it is not from an identified developer.
-```
-Next to it, you will find an ```Open Anyway``` button. Click on it, and a window with the following will open:
-```
-macOS cannot verify the developer of "VirtualShip.pkg". Are you sure you want to open it?
-```
-Click the ```Open``` button, and after you follow all the directions, VirtualShip will be installed.
+The preferred method (in the future) for Mac OS will be the script install method. As of December 7th, 2020, that method is being developed and is set to be released on December 20th, 2020. Follow the News page for more information.
 ## Install Dependencies
 First things first, we must install dependencies. Since VirtualShip is still in its pre-production stages, many of the following stocks have not been created. Below is a list of all the dependencies that must be created, and then we will go into much more detail:
 * Python 3
@@ -72,22 +60,17 @@ brew install git
 Then, check the version again, and you should be good, and all the dependencies are now installed.
 
 ## Create Folders
-The next step is to create the folders, in which VirtualShip will operate in. We will need to create three folders: ```Warehouse```, ```Garage```, and ```Shipper```. All three of these folders will be created in the ```/usr/local``` directory.
-### Shipper
-First, we need to create the Shipper location. Navigate to ```/usr/local`` with the following:
+The next step is to create the folders, in which VirtualShip will operate in. We will need to create two folders: ```Warehouse``` and ```Garage```. All three of these folders will be created in the ```/usr/local``` directory.
+### Warehouse
+First, we need to create the Warehouse location. Navigate to ```/usr/local`` with the following:
 ```
 cd /usr/local
 ```
-Next, we will need to create the Shipper folder. The Shipper folder is the location where all the code in this repository is stored, so we wil create this folder first. Run the following (it will ask for a password):
-```
-sudo mkdir Shipper
-```
-Note: the below folder commands assume you stay in the ```/usr/local``` directory.
-### Warehouse
-The Warehouse folder is where VirtualShip will store all the dependencies for a particular package. Do the same thing that we did for Shipper:
+Next, we will need to create the Warehouse folder. The Warehouse folder is the location where all the code in this repository is stored, so we will create this folder first. Run the following (it will ask for a password):
 ```
 sudo mkdir Warehouse
 ```
+Note: the below folder commands assume you stay in the ```/usr/local``` directory.
 ### Garage
 The Garage folder is where VirtualShip will store the actual package you want to download. Do the same thing that we did for Warehouse:
 ```
@@ -96,7 +79,6 @@ sudo mkdir Garage
 ### Permissions
 And all the folders should be created now. The next step is to modify the permissions of these three folders using the ```chmod``` command. Run the following commands below (it may ask for your password):
 ```
-sudo chmod -R 777 Shipper
 sudo chmod -R 777 Warehouse
 sudo chmod -R 777 Garage
 ```
@@ -106,14 +88,12 @@ Note: The above commands assume you are in the directory ```/usr/local```
 After you create all of these folders, you must update the PATH variable to match. The PATH is what the system looks for when you run a command. If these folders are not in the PATH variable, the shell will return a ```command not found``` error, which no one wants. We will need to add:
 ```
 /usr/local/Warehouse
-/usr/local/Warehouse/bin
 /usr/local/Garage
 /usr/local/Garage/bin
-/usr/local/Shipper
 ```
 to the path. In order to do this, we must run the following command:
 ```
-export PATH="/usr/local/Warehouse:/usr/local/Warehouse/bin:/usr/local/Garage:/usr/local/Garage/bin:/usr/local/Shipper:$PATH"
+export PATH="/usr/local/Warehouse:/usr/local/Warehouse/bin:/usr/local/Garage:/usr/local/Garage/bin:$PATH"
 ```
 And it should work. To check if it updated correctly, run this command:
 ```
@@ -121,7 +101,7 @@ echo $PATH
 ```
 It should return something like the following:
 ```
-/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/Warehouse:/usr/local/Warehouse/bin:/usr/local/Garage:/usr/local/Garage/bin:/usr/local/Shipper:/usr/local/:/Library/Apple/usr/bin
+/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/Warehouse:/usr/local/Garage:/usr/local/Garage/bin:/usr/local/:/Library/Apple/usr/bin
 ```
 
 ## Install code
@@ -129,17 +109,13 @@ Finally, after all of the above steps are completed, you can actually install th
 ```
 cd /usr/local
 ```
-Next, we will need to download all the code from all branches in this repository, then move it into the Shipper folder, then extract the correct files. In order to do this, we must run a series of commands (it might ask for your password):
+Next, we will need to download all the code from all branches in this repository, then move it into the Warehouse folder, then extract the correct files. In order to do this, we must run a series of commands (it might ask for your password):
 ```
-sudo git clone --mirror https://github.com/VirtualShip/Core
-sudo mv Core.git Shipper/.git
-cd Shipper/.git
-sudo nano config
-```
-Here, it will open the GNU nano editor that comes preinstalled with Mac OS. In this config file, you will notice a line that reads ```bare=true```. You will want to delete that line from the config file. Next, continue with the commands:
-```
-cd ..
-sudo git checkout
+sudo git clone https://github.com/VirtualShip/Core
+sudo mv Core /usr/local/Warehouse
+cd /usr/local/Warehouse
+mv /usr/local/Warehouse/Core* /usr/local/Warehouse
+rm -rf -d Core
 ```
 Now that you've extracted all the code, we will need to make the ```ship``` file executable. To do this, run the following:
 ```
