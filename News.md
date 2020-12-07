@@ -9,5 +9,5 @@ This is a News page designed to inform you about the most recent topics regardin
 PLEASE NOTE: All above dates are projections, and are subject to change.
 
 # News
-## Version 0.2.0 (Alpha) Released!
+### Version 0.2.0 (Alpha) Released!
 **December 7, 2020**: v0.2.0 of VirtualShip has been released. The release is a major developmental change to the overall VirtualShip project. Windows compatibility goals have been dropped due to demand. Package install has also been set as deprecated, as major issues could not be fixed. A script install milestone has been set in place (see above), and now VirtualShip only creates two folders.
