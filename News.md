@@ -9,6 +9,8 @@ This is a News page designed to inform you about the most recent topics regardin
 PLEASE NOTE: All above dates are projections, and are subject to change.
 
 # News
+### New Product: aardvark_shell_utils
+**December 9, 2020** v0.2.4 of VirtualShip has been released, along with support for a new product and stock: aardvark_shell_utils. Aardvark Shell Utils is "a collection of 3 utilities designed to aid the user when working with shell scripts, or from the shell command line". You can install aardvark with the usual command: ```ship order aardvark_shell_utils```
 ### New Product: aalib
 **December 8, 2020** v0.2.1 of VirtualShip has been released, along with support for a new product and stock: aalib. AAlib is "an [sic] portable ascii art GFX library." You can install AAlib with the usual command: ```ship order aalib```
 ### Version 0.2.0 (Alpha) Released!
