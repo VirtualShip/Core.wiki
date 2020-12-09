@@ -7,9 +7,8 @@ Confused about VirtualShip terminology? You've come to the right place! Remember
 * Maintain: Maintain is the term that we use when we update dependencies
 * Return: Return is the term that we use for uninstall
 ## Locations
-* Warehouse: The folder used to store dependencies
+* Warehouse: The folder used to store the code
 * Garage: The folder used to store your main packages
-* Shipper: The folder used to store the code in this repository
 * Factory: The place where the materials are retrieved from, and the place where refurbish/maintain happens
 ## Things
 * Materials: The components of a package
