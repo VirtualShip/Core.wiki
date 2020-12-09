@@ -9,5 +9,7 @@ This is a News page designed to inform you about the most recent topics regardin
 PLEASE NOTE: All above dates are projections, and are subject to change.
 
 # News
+### New Product: aalib
+**December 8, 2020** v0.2.1 of VirtualShip has been released, along with support for a new product and stock: aalib. AAlib is "an [sic] portable ascii art GFX library." You can install AAlib with the usual command: ```ship order aalib```
 ### Version 0.2.0 (Alpha) Released!
 **December 7, 2020**: v0.2.0 of VirtualShip has been released. The release is a major developmental change to the overall VirtualShip project. Windows compatibility goals have been dropped due to demand. Package install has also been set as deprecated, as major issues could not be fixed. A script install milestone has been set in place (see above), and now VirtualShip only creates two folders.
