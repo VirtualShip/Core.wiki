@@ -2,3 +2,4 @@ This is the Products directory. Below you will see links to all of the products 
 
 # Products
 ## A
+* [a52dec](https://github.com/VirtualShip/Core/wiki/Products/a52dec)
