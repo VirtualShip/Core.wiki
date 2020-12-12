@@ -93,7 +93,7 @@ After you create all of these folders, you must update the PATH variable to matc
 ```
 to the path. In order to do this, we must run the following command:
 ```
-export PATH="/usr/local/Warehouse:/usr/local/Warehouse/bin:/usr/local/Garage:/usr/local/Garage/bin:$PATH"
+export PATH="/usr/local/Warehouse:/usr/local/Garage:/usr/local/Garage/bin:$PATH"
 ```
 And it should work. To check if it updated correctly, run this command:
 ```
@@ -115,10 +115,10 @@ sudo git clone https://github.com/VirtualShip/Core
 sudo mv Core /usr/local/Warehouse
 cd /usr/local/Warehouse
 mv /usr/local/Warehouse/Core* /usr/local/Warehouse
-rm -rf -d Core
+sudo rm -rf -d Core
 ```
 Now that you've extracted all the code, we will need to make the ```ship``` file executable. To do this, run the following:
 ```
-chmod +x ship
+sudo chmod +x ship
 ```
 And you've successfully installed VirtualShip!
