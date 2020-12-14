@@ -1,7 +1,7 @@
 This is a News page designed to inform you about the most recent topics regarding the development of VirtualShip. Please note that VirtualShip is currently in alpha testing, pre-release development mode, so many issues and/or bugs will show up one time or another. See below news for the most current information on the status of VirtualShip. For now, here are some quick facts about the development of VirtualShip:
 
 * Developers: 1
-* Project Start: 12/23/2020
+* Project Start: 11/23/2020
 * Next Project Milestone: Script Install
 * Milestone Projected Date: 12/20/2020
 * Beta Status Change Projected Date: 1/1/2021
@@ -9,6 +9,8 @@ This is a News page designed to inform you about the most recent topics regardin
 PLEASE NOTE: All above dates are projections, and are subject to change.
 
 # News
+### Version 0.3.0 (Alpha) Released!
+**December 12, 2020** v0.3.0 of VirtualShip has been released. This release introduces a major structural change to the VirtualShip project: we have separated the ```return.sh``` and ```refurbish.sh``` functions into separate folders within the Warehouse: ```return``` and ```refurbish```. This is for the ease of adding more products to a folder instead of a growing file. The speed of VirtualShip downloads have also been increased, and minor bugs have been fixed. Update to this version from an existing install by entering ```ship refurbish ship``` in the terminal.
 ### New Product: aardvark_shell_utils
 **December 9, 2020** v0.2.4 of VirtualShip has been released, along with support for a new product and stock: aardvark_shell_utils. Aardvark Shell Utils is "a collection of 3 utilities designed to aid the user when working with shell scripts, or from the shell command line". You can install aardvark with the usual command: ```ship order aardvark_shell_utils```
 ### New Product: aalib
