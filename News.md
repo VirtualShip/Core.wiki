@@ -3,12 +3,14 @@ This is a News page designed to inform you about the most recent topics regardin
 * Developers: 1
 * Project Start: 11/23/2020
 * Next Project Milestone: Script Install
-* Milestone Projected Date: 12/20/2020
-* Beta Status Change Projected Date: 1/1/2021
+* Milestone Projected Date: 12/25/2020
+* Beta Status Change Projected Date: 2/1/2021
 
 PLEASE NOTE: All above dates are projections, and are subject to change.
 
 # News
+### Bug Fix: maintain
+**December 16, 2020** v0.3.1 of VirtualShip has been released, along with instructions to refurbish from predated versions all the way up to v0.3.0. A bug had been founded concerning the script file maintain.sh, so you will need to manually refurbish. Luckily, it can be done by copy and pasting the instructions in the release notes.
 ### Version 0.3.0 (Alpha) Released!
 **December 12, 2020** v0.3.0 of VirtualShip has been released. This release introduces a major structural change to the VirtualShip project: we have separated the ```return.sh``` and ```refurbish.sh``` functions into separate folders within the Warehouse: ```return``` and ```refurbish```. This is for the ease of adding more products to a folder instead of a growing file. The speed of VirtualShip downloads have also been increased, and minor bugs have been fixed. Update to this version from an existing install by entering ```ship refurbish ship``` in the terminal.
 ### New Product: aardvark_shell_utils
