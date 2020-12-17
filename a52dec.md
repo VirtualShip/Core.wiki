@@ -17,4 +17,4 @@ ship return a52dec
 ### Statistics
 * Version: 0.7.4 (stable)
 * Tested on: Big Sur, Catalina
-* License: GPL-2.0
+* Speed: 14 seconds
