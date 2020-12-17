@@ -1,5 +1,17 @@
 # For Mac OS
-The preferred method (in the future) for Mac OS will be the script install method. As of December 7th, 2020, that method is being developed and is set to be released on December 20th, 2020. Follow the News page for more information.
+The preferred method to install VirtualShip on Mac OS is using the script method. However, it is till in its alpha stages, so if this method doesn't work, try manually installing it. Here is an overview of what the script does:
+* Installs HomeBrew
+* Installs Python (python 3, pip, and ssl)
+* Installs Gdown
+* Installs Git
+* Uninstalls HomeBrew
+* Installs VirtualShip
+
+You may notice that we make use of HomeBrew, another package installer, to install these dependencies. In the future, we may release a major release to remove the python and gdown dependencies (see News for more info). Alright, so simply type the following code into the terminal to install:
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/VirtualShip/Core/install/install.sh)"
+```
+And you're done!
 ## Install Dependencies
 First things first, we must install dependencies. Since VirtualShip is still in its pre-production stages, many of the following stocks have not been created. Below is a list of all the dependencies that must be created, and then we will go into much more detail:
 * Python 3
