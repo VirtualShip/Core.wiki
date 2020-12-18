@@ -17,4 +17,4 @@ ship return aalib
 ### Statistics
 * Version: 1.2 (stable)
 * Tested on: Big Sur, Catalina
-* License: GPL-2.0
+* Speed: 15 seconds
