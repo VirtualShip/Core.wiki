@@ -2,15 +2,19 @@ This is a News page designed to inform you about the most recent topics regardin
 
 * Developers: 1
 * Project Start: 11/23/2020
-* Next Project Milestone: Script Install
-* Milestone Projected Date: 12/25/2020
-* Beta Status Change Projected Date: 2/1/2021
+* Next Project Milestone: Application Install
+* Milestone Projected Date: 2/12/2021
+* Stable Status Change Projected Date: 1/1/2022
 
 PLEASE NOTE: All above dates are projections, and are subject to change.
 
 # News
+###Version 1.0.0 (Beta) Released!
+**December 18, 2020** v1.0.0 of VirtualShip has been released! This release is a major release, and is a huge milestone to the VirtualShip project as a whole. It introduces ```gdrived```, a small program used in the place of three dependencies. It also greatly improves the efficiency of downloading items as well. To update, see the release notes.
+### New Product: abcmidi
+**December 17, 2020** v0.3.3 of VirtualShip has been released, along with a support for a new product and stock: abcmidi. abcmidi is "a program that converts an abc music notation file to a MIDI file." You can install abcmidi with the usual command: ```ship order abcmidi```
 ### New Product: abcm2ps
-**December 16, 2020** v0.3.2 of VirtualShip has been released, along with a support for a new product and stock: abcm2ps. abcm2ps is "is a command line program which converts ABC to music sheet in PostScript or SVG format." You can install abcm2ps with the usual command: ```ship order abcm2ps```
+**December 16, 2020** v0.3.2 of VirtualShip has been released, along with a support for a new product and stock: abcm2ps. abcm2ps is "a command line program which converts ABC to music sheet in PostScript or SVG format." You can install abcm2ps with the usual command: ```ship order abcm2ps```
 ### Bug Fix: Maintain
 **December 16, 2020** v0.3.1 of VirtualShip has been released, along with instructions to refurbish from predated versions all the way up to v0.3.0. A bug had been founded concerning the script file maintain.sh, so you will need to manually refurbish. Luckily, it can be done by copy and pasting the instructions in the release notes.
 ### Version 0.3.0 (Alpha) Released!
