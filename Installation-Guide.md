@@ -1,75 +1,27 @@
 # For Mac OS
 The preferred method to install VirtualShip on Mac OS is using the script method. However, it is till in its alpha stages, so if this method doesn't work, try manually installing it. Here is an overview of what the script does:
-* Installs HomeBrew
-* Installs Python (python 3, pip, and ssl)
-* Installs Gdown
-* Installs Git
-* Uninstalls HomeBrew
+* Installs dependencies
 * Installs VirtualShip
 
 You may notice that we make use of HomeBrew, another package installer, to install these dependencies. In the future, we may release a major release to remove the python and gdown dependencies (see News for more info). Alright, so simply type the following code into the terminal to install:
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/VirtualShip/Core/install/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/VirtualShip/Core/main/.install)"
 ```
 And you're done!
 ## Install Dependencies
 First things first, we must install dependencies. Since VirtualShip is still in its pre-production stages, many of the following stocks have not been created. Below is a list of all the dependencies that must be created, and then we will go into much more detail:
-* Python 3
-* pip
-* ssl
-* gdown
+* curl
 * git
-### Python 3
-First, we need to install python 3. There are a number of ways to achieve this, but until we come up with a formula for Python, we recommend Homebrew for this task (isn't it ironic, using a package manager to install dependencies for another package manager). Run the following:
-```
-brew install python
-```
-This should install the latest version of Python 3. However, there is another way. You can navigate to: https://www.python.org/downloads/mac-osx/, and then download the installer for Mac OS. Follow the instructions on the installer, and you should be good. To test if it is correctly installed, run:
-```
-python3 --version
-```
-### pip
-If you have installed python 3, you should already have pip. To check, run the following:
-```
-pip3 --version
-```
-If for some reason you don't have pip, try the following steps to install pip3. First, we must download the ```get-pip.py``` python script, which will install pip on Mac OS. Run the following:
-```
-curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-```
-Then, we will need to run the python script:
-```
-python3 get-pip.py
-```
-Finally, check the version of pip3, and you should be good with pip.
 
-### ssl
-Again, ssl comes packaged with python. If you installed with Homebrew (which is recommended), you will need to try to reinstall it:
-```
-brew reinstall python
-```
-And it should work. This is really the only solution to this problem, since you need ssl to connect to the web through code. If you didn't use homebrew, try reinstalling it through the installer on the python website.
-
-### gdown
-Gdown relies on python 3, pip, and ssl to get it working. If you don't have gdown already, you can install it with the following command:
-```
-pip3 install gdown
-```
-Otherwise, you can check your version of gdown:
-```
-gdown --version
-```
+### curl
+Curl comes pre-installed with Mac OS, so you don't have to install it again.
 
 ### git
 Finally, the last dependency you must install is git. Git is the CLI for Github (the website you're on right now), and VirtualShip needs it to clone repositories, read information, etc. Many systems already have it installed; check with:
 ```
 git --version
 ```
-If that fails, it means you don't have git. Use Homebrew for this task:
-```
-brew install git
-```
-Then, check the version again, and you should be good, and all the dependencies are now installed.
+If you don't have it, Mac OS will install it automatically, so you don't have to worry.
 
 ## Create Folders
 The next step is to create the folders, in which VirtualShip will operate in. We will need to create two folders: ```Warehouse``` and ```Garage```. All three of these folders will be created in the ```/usr/local``` directory.
@@ -126,11 +78,12 @@ Next, we will need to download all the code from all branches in this repository
 sudo git clone https://github.com/VirtualShip/Core
 sudo mv Core /usr/local/Warehouse
 cd /usr/local/Warehouse
-mv /usr/local/Warehouse/Core* /usr/local/Warehouse
+mv /usr/local/Warehouse/Core/* /usr/local/Warehouse
 sudo rm -rf -d Core
 ```
-Now that you've extracted all the code, we will need to make the ```ship``` file executable. To do this, run the following:
+Now that you've extracted all the code, we will need to make the ```ship``` and ```gdrived``` files executable. To do this, run the following:
 ```
 sudo chmod +x ship
+sudo chmod +x gdrived
 ```
 And you've successfully installed VirtualShip!
