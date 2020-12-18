@@ -6,4 +6,4 @@ This is the Products directory. Below you will see links to all of the products 
 * [aalib](https://github.com/VirtualShip/Core/wiki/aalib)
 * [aardvark_shell_utils](https://github.com/VirtualShip/Core/wiki/aardvark_shell_utils)
 * [abcm2ps](https://github.com/VirtualShip/Core/wiki/abcm2ps)
-* [abcmidi](https://github.com/VirtualShip/Core/wiki/abcmidi
+* [abcmidi](https://github.com/VirtualShip/Core/wiki/abcmidi)
