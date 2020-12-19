@@ -4,8 +4,9 @@ Confused about VirtualShip terminology? You've come to the right place! Remember
 ## Actions
 * Order: An order is the term that we use for install
 * Refurbish: Refurbish is the term that we use for update
-* Maintain: Maintain is the term that we use when we update dependencies
+* Maintain: Maintain is the term that we use when we update VirtualShip
 * Return: Return is the term that we use for uninstall
+* Backorder: Backorder is the term that we use for requesting products
 ## Locations
 * Warehouse: The folder used to store the code
 * Garage: The folder used to store your main packages
