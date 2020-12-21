@@ -9,6 +9,10 @@ This is a News page designed to inform you about the most recent topics regardin
 PLEASE NOTE: All above dates are projections, and are subject to change.
 
 # News
+### New Product: ack
+**December 20, 2020** v1.1.5 of VirtualShip has been released, along with support for a new product and stock: ack. ack is a program, like grep, but optimized for programmers with a few new features and efficient designs. You can install ack with the usual command: ```ship order ack```
+### Version 1.1.0 (Beta) Released
+**December 19, 2020** v1.1.0 of VirtualShip has been released! This release features the complete removal of all dependencies, as well as a new feature: ```backorder```. You can use ```backorder``` to request new products, in the form: ```ship backorder <product>```
 ### Version 1.0.0 (Beta) Released!
 **December 18, 2020** v1.0.0 of VirtualShip has been released! This release is a major release, and is a huge milestone to the VirtualShip project as a whole. It introduces ```gdrived```, a small program used in the place of three dependencies. It also greatly improves the efficiency of downloading items as well. To update, see the release notes.
 ### New Product: abcmidi
