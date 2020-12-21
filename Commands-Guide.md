@@ -26,7 +26,7 @@ And it will work!
 
 # Return
 
-The final command available in VirtualShip is the return command. It is used to return a product: to uninstall a package. For example, if you wanted to uninstall ```a52dec```, you would run:
+Another command available in VirtualShip is the return command. It is used to return a product: to uninstall a package. For example, if you wanted to uninstall ```a52dec```, you would run:
 ```
 ship return a52dec
 ```
@@ -35,3 +35,21 @@ As with the order command, you cannot do the following:
 ship return ship
 ```
 Which also has obvious reasons why.
+
+# Backorder
+
+The backorder command in VirtualShip is similar to a request. It is used to request for a product that is _not in stock_ but you would like for it _to be in stock_. The backorder command creates an issue describing what product you want in stock. Note: before you issue a backorder command, be sure that:
+* It is a product
+* The product is not in stock
+* The product is working
+* The product has a stable release
+* The product is not currently being worked on
+
+When you have made sure of the above, you can then issue the command. For example, if you wanted ```ffmpeg``` to be in stock, you would type:
+```
+ship backorder ffmpeg
+```
+It will then ask for a description, in which case you might add:
+```
+Play, record, convert, and stream audio and video
+```
